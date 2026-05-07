@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>NO24 MOVIE - 언터처블: 1%의 우정</title>
+    <link rel="stylesheet" href="./style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+</head>
+<body style="background-color: #fff;">
+    <!-- 최상단 헤더 -->
+    <header class="top-header" style="border-bottom: 1px solid var(--border-color);">
+        <div class="logo"><a href="./index.html">NO24 MOVIE</a></div>
+        <div class="search-bar">
+            <input type="text" placeholder="찾으시는 영화 CD 제목, 감독을 검색해보세요!">
+            <button>검색</button>
+        </div>
+        <div class="user-menu">
+            <a href="./login.html">로그인</a>
+            <a href="#">회원가입</a>
+            <a href="./mypage.html">마이페이지</a>
+        </div>
+    </header>
+
+    <nav class="gnb">
+        <ul style="border-bottom: 1px solid var(--border-color);">
+            <li class="active">빠른예매</li>
+            <li>박스오피스</li>
+            <li>개봉예정작</li>
+            <li>시사회/이벤트</li>
+            <li>VOD 특별관</li>
+        </ul>
+    </nav>
+
+    <!-- 영화 상세 정보 메인 영역 -->
+    <main class="detail-container">
+        <div class="detail-layout">
+            <!-- 1. 좌측: 포스터 이미지 영역 -->
+            <div class="cover-section">
+                <!-- 언터처블 포스터 이미지 -->
+                <img src="https://i.namu.wiki/i/UEkRnPoqKYutjCLhTt2mGOPz8wc975aWIg3gYIC8yC9azRACiyyD54npYa8uEqk2EjmmOas4bQ9sqokyhLwA3Q.webp" alt="언터처블 포스터" class="detail-cover">
+                <div class="cover-btns">
+                    <button>사이즈비교</button>
+                    <button>공유하기</button>
+                </div>
+            </div>
+
+            <!-- 2. 중앙: 상세 정보 영역 -->
+            <div class="info-section">
+                <div class="info-header">
+                    <span class="badge">CD/블루레이</span>
+                    <h2>언터처블: 1%의 우정 풀슬립 한정판 (리마스터링)</h2>
+                    <p class="authors">올리비에르 나카체, 에릭 토레다노 (감독) | 프랑수아 클루제, 오마 사이 (주연) | 2012년 개봉</p>
+                    <p class="rating">⭐⭐⭐⭐⭐ 9.9 | 최고의 힐링 영화 | 판매지수 2,590</p>
+                    
+                    <div class="movie-tags" style="margin-top: 15px;">
+                        <span class="tag">#코미디</span>
+                        <span class="tag">#드라마</span>
+                        <span class="tag">#명작</span>
+                        <span class="tag">#실화바탕</span>
+                        <span class="tag">#우정</span>
+                        <span class="tag hidden-tag" style="display:none;">#프랑스영화</span>
+                        <span class="tag hidden-tag" style="display:none;">#감동</span>
+                        <button class="tag-more-btn" onclick="this.parentElement.querySelectorAll('.hidden-tag').forEach(t => t.style.display='inline-block'); this.style.display='none';">+ 더보기</button>
+                    </div>
+                </div>
+
+                <div class="price-info">
+                    <div class="price-row"><span class="label">정가</span><span class="val strike">35,000원</span></div>
+                    <div class="price-row"><span class="label">판매가</span><span class="val sell-price">32,000원 <span class="discount" style="color:#d22828;">(8% 할인)</span></span></div>
+                    <div class="price-row"><span class="label">NO포인트</span><span class="val point">320원 (1% 적립) + 멤버십 추가적립</span></div>
+                </div>
+                
+                <div class="extra-info">
+                    <div class="info-row"><span class="label">추가혜택쿠폰</span><span class="val"><span style="background:#E50914; color:#fff; padding:2px 5px; font-size:11px; border-radius:2px;">쿠폰받기</span> 주문금액대별 할인쿠폰</span></div>
+                    <div class="info-row"><span class="label">결제혜택</span><span class="val">카카오페이 3,000원 즉시할인<br>네이버페이 2,000원 추첨 적립</span></div>
+                    <div class="info-row" style="margin-top:20px; border-top:1px dashed #eee; padding-top:20px;">
+                        <span class="label">배송안내</span>
+                        <span class="val">
+                            <strong style="color:#E50914;">당일배송</strong> 14시까지 주문하면 <strong>오늘</strong> 도착예정<br>
+                            <span style="font-size:12px; color:#888;">배송비: 무료</span>
+                        </span>
+                    </div>
+                </div>
+
+                <div class="movie-plot">
+                    <h3>작품소개 및 줄거리</h3>
+                    <p><strong style="font-size:18px; color:var(--primary-color);">"상위 1% 귀족남과 하위 1% 무일푼의 만남!"</strong></p>
+                    <p>하루 24시간 내내 돌봐주는 손길이 없으면 아무 것도 할 수 없는 전신불구의 상위 1% 백만장자 귀족 '필립'(프랑수아 클루제).</p>
+                    <p>어느 날 우연히, 가진 것이라곤 건강한 신체가 전부인 하위 1% 무일푼 백수 '드리스'(오마 사이)를 만나게 된다. 거침없고 자유로운 그의 성격에 흥미를 느낀 필립은 자신을 간호하는 내기를 제안하게 되는데...</p>
+                    <p>전혀 어울릴 것 같지 않던 극과 극의 두 남자는 기상천외한 동거를 시작하며, 타인의 동정보다는 진정한 이해와 소통을 바탕으로 한 기적 같은 1%의 위대한 우정을 만들어 간다.</p>
+                </div>
+            </div>
+
+            <!-- 3. 우측: 따라다니는 컨트롤 박스 (스티키 메뉴) -->
+            <div class="buy-section">
+                <div class="sticky-box">
+                    <div class="qty-box">
+                        수량 <input type="number" value="1" min="1">
+                    </div>
+                    <div class="total-price">
+                        총 상품금액 별도 <strong>32,000원</strong>
+                    </div>
+                    <button class="btn-blue" onclick="alert('카트에 담겼습니다.')">카트에 넣기</button>
+                    <button class="btn-teal" onclick="alert('구매 페이지로 이동합니다.')">바로구매</button>
+                    <button class="btn-white">리스트에 넣기</button>
+                    
+                    <div style="margin-top:20px; font-size:12px; color:#777; line-height:1.5;">
+                        · 국내배송만 가능<br>
+                        · 문화비소득공제 가능 (CD류)
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NO24 MOVIE - 4K UHD / 블루레이</title>
+    <link rel="stylesheet" href="./style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- 양측 광고 영역 (스카이스크래퍼 배너) -->
+    <div class="wing-banner left-wing">
+        <div class="ad-content">
+            <span class="ad-label">광고 영역</span>
+            <p>월간 CD 정기구독<br><strong>50% 특가</strong></p>
+        </div>
+    </div>
+    <div class="wing-banner right-wing">
+        <div class="ad-content">
+            <span class="ad-label">광고 영역</span>
+            <p>신규 가입 시<br><strong>10,000 P</strong></p>
+        </div>
+    </div>
+    
+    <!-- 최상단 헤더 -->
+    <header class="top-header">
+        <div class="logo"><a href="./index.html">NO24 MOVIE</a></div>
+        <div class="search-bar">
+            <input type="text" placeholder="찾으시는 영화 CD 제목, 감독을 검색해보세요!">
+            <button>검색</button>
+        </div>
+        <div class="user-menu">
+            <a href="./login.html">로그인</a>
+            <a href="#">회원가입</a>
+            <a href="./mypage.html">마이페이지</a>
+        </div>
+    </header>
+
+    <nav class="gnb">
+        <ul>
+            <li class="active">빠른예매</li>
+            <li>박스오피스</li>
+            <li>개봉예정작</li>
+            <li>시사회/이벤트</li>
+            <li>VOD 특별관</li>
+        </ul>
+    </nav>
+
+    <!-- 서브 페이지 메인 컨테이너 -->
+    <main class="sub-page-container">
+        <!-- 1. 좌측 사이드바 -->
+        <aside class="sidebar">
+            <div class="sidebar-title">CD CATEGORY</div>
+            <ul class="sidebar-menu">
+                <li><a href="./closed.html" style="text-decoration: line-through; color: #999;">한국영화 CD (폐쇄)</a></li>
+                <li><a href="./foreign.html">해외영화 CD</a></li>
+                <li><a href="#">명작/고전 CD (리마스터링)</a></li>
+                <li style="background-color: #fcfcfc;"><a href="./4k_bluray.html" style="color: var(--primary-color); font-weight: bold;">4K UHD / 블루레이</a></li>
+                <li><a href="#">영화 OST CD</a></li>
+                <li><a href="#">감독 특별전 패키지</a></li>
+                <li><a href="#">중고 영화 CD 특가샵</a></li>
+                <li><a href="#">영화 포스터/굿즈</a></li>
+            </ul>
+        </aside>
+
+        <!-- 2. 우측 서브 페이지 컨텐츠 영역 -->
+        <section class="sub-content">
+            
+            <!-- 상단 랭킹 + 베스트 상품 (이미지2 상단 형식) -->
+            <div class="top-sub-section">
+                <!-- 이주의 인기 순위 (좌측) -->
+                <div class="rank-list">
+                    <h3 style="margin-bottom: 20px; font-size: 16px;">예약/베스트 순위 ></h3>
+                    <ul>
+                        <li><span class="rank-num">1</span> 인터스텔라 얼티밋</li>
+                        <li><span class="rank-num" style="background:#555;">2</span> 듄 파트2 스틸북</li>
+                        <li><span class="rank-num" style="background:#777;">3</span> 가디언즈 오브 갤럭시</li>
+                        <li><span class="rank-num" style="background:#999;">4</span> 타이타닉 리마스터링</li>
+                        <li><span class="rank-num" style="background:#bbb;">5</span> 어바웃 타임 풀슬립</li>
+                    </ul>
+                </div>
+                <!-- 진열 상품 (우측) -->
+                <div class="top-items">
+                    <div class="top-item-card" onclick="location.href='./detail.html'" style="cursor:pointer;">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReX5Q8FyI51tVrnW6AKluG6BtsjziFAkU5pQ&s" alt="인셉션">
+                        <h4 style="font-size:14px; margin-bottom:5px;">인셉션 4K 얼티밋 에디션</h4>
+                        <div class="movie-tags" style="justify-content:center;">
+                            <span class="tag">#SF</span>
+                            <span class="tag">#액션</span>
+                            <span class="tag">#스릴러</span>
+                        </div>
+                        <p style="color:#666; font-size:12px;">크리스토퍼 놀란</p>
+                        <strong style="display:block; margin-top:5px; color:var(--primary-color);">45,000원</strong>
+                    </div>
+                    <div class="top-item-card" onclick="location.href='./detail_dune.html'" style="cursor:pointer;">
+                        <img src="https://i.namu.wiki/i/1ZOJDCSjLBR4E0u7zMvv1puGcSQ_GhvjLnvO4lYOnnVWch8LBNMQKvjislmbYghU4kjS_2E0Kz-_3e7NmiovVw.webp" alt="듄">
+                        <h4 style="font-size:14px; margin-bottom:5px;">듄: 파트 1 (아웃케이스)</h4>
+                        <div class="movie-tags" style="justify-content:center;">
+                            <span class="tag">#SF</span>
+                            <span class="tag">#모험</span>
+                            <span class="tag">#영상미</span>
+                        </div>
+                        <p style="color:#666; font-size:12px;">드니 빌뇌브</p>
+                        <strong style="display:block; margin-top:5px; color:var(--primary-color);">38,500원</strong>
+                    </div>
+                    <div class="top-item-card" onclick="location.href='./detail_titanic.html'" style="cursor:pointer;">
+                        <img src="https://i.namu.wiki/i/J-AwFq-6xzVxDQpE3q3CwCL_QBzYfL6MPINXL1kWPeNlZXWNjayXfzXqqyi8luo4m4GM9Bsh_nhy9Ig3m5a8FQ.webp" alt="타이타닉">
+                        <h4 style="font-size:14px; margin-bottom:5px;">타이타닉 25주년 4K</h4>
+                        <div class="movie-tags" style="justify-content:center;">
+                            <span class="tag">#로맨스</span>
+                            <span class="tag">#재난</span>
+                            <span class="tag">#명작</span>
+                        </div>
+                        <p style="color:#666; font-size:12px;">제임스 카메론</p>
+                        <strong style="display:block; margin-top:5px; color:var(--primary-color);">42,000원</strong>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 하단 MD 추천 (이미지2 하단 2분할 형식) -->
+            <div class="md-pick-container">
+                <div class="md-col">
+                    <h3>MD추천 SF 명작 4K ></h3>
+                    <ul class="horizontal-list">
+                        <li onclick="location.href='./detail_cyberpunk.html'" style="cursor:pointer;">
+                            <img src="https://images.unsplash.com/photo-1614027164847-1b28cfe1df60?ixlib=rb-1.2.1&auto=format&fit=crop&w=300&q=80" alt="SF영화커버">
+                            <div class="horizontal-info">
+                                <span style="font-size:12px; color:var(--primary-color);">[SF 명작]</span>
+                                <h4>사이버펑크 컬렉션 4K</h4>
+                                <div class="movie-tags">
+                                    <span class="tag">#SF</span>
+                                    <span class="tag">#액션</span>
+                                    <span class="tag">#사이버펑크</span>
+                                    <button class="tag-more-btn" onclick="event.stopPropagation(); this.innerHTML='#명작 #키아누리브스 #철학적'; this.onclick=null;">+ 더보기</button>
+                                </div>
+                                <p>SF 장르의 바이블</p>
+                                <p style="font-size:12px; color:#999; margin-bottom:5px;">예약도서 특별가</p>
+                                <span class="price">89,000원 <span style="font-size:12px; font-weight:normal;">(10%↓)</span></span>
+                                <div class="point">ⓟ 890원 적립</div>
+                            </div>
+                        </li>
+                        <li onclick="location.href='./detail_deadpool.html'" style="cursor:pointer;">
+                            <img src="https://images.unsplash.com/photo-1626814026160-2237a95fc5a0?ixlib=rb-1.2.1&auto=format&fit=crop&w=300&q=80" alt="액션오락">
+                            <div class="horizontal-info">
+                                <span style="font-size:12px; color:var(--primary-color);">[마블 스튜디오]</span>
+                                <h4>데드풀 4K 스틸북 풀슬립</h4>
+                                <div class="movie-tags">
+                                    <span class="tag rated-19">#+19</span>
+                                    <span class="tag">#액션</span>
+                                    <span class="tag">#코미디</span>
+                                    <span class="tag hidden-tag" style="display:none;">#마블</span>
+                                    <span class="tag hidden-tag" style="display:none;">#안티히어로</span>
+                                    <span class="tag hidden-tag" style="display:none;">#제4의벽선넘기</span>
+                                    <button class="tag-more-btn" onclick="event.stopPropagation(); this.parentElement.querySelectorAll('.hidden-tag').forEach(t => t.style.display='inline-block'); this.style.display='none';">+ 더보기</button>
+                                </div>
+                                <p>끝내주는 안티히어로의 탄생</p>
+                                <p style="font-size:12px; color:#999; margin-bottom:5px;">통쾌한 청불 액션 명작</p>
+                                <span class="price">33,000원</span>
+                                <div class="point">ⓟ 330원 적립</div>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="md-col">
+                    <h3>MD추천 로맨스/드라마 ></h3>
+                    <ul class="horizontal-list">
+                        <li onclick="location.href='./detail_lalaland.html'" style="cursor:pointer;">
+                            <img src="https://mblogthumb-phinf.pstatic.net/MjAxNzAxMTdfMjcx/MDAxNDg0NjMyMzY1NTE5.Se3DarDUe06FmIIRxnzq4ZUMXBohi_vo9bggKYtvUB4g.1e3VagLIM5K7xDje0NTorE98HfrHGl_YcL7QVuPLN-Mg.PNG.slivermoon85/LALA_LAND-1.png?type=w800" alt="라라랜드">
+                            <div class="horizontal-info">
+                                <span style="font-size:12px; color:var(--primary-color);">[OST 대서사시]</span>
+                                <h4>라라랜드 렌티큘러 블루레이</h4>
+                                <div class="movie-tags">
+                                    <span class="tag">#로맨스</span>
+                                    <span class="tag">#뮤지컬</span>
+                                    <span class="tag">#음악</span>
+                                    <button class="tag-more-btn" onclick="this.innerHTML='#꿈 #LA #명곡'; this.onclick=null;">+ 더보기</button>
+                                </div>
+                                <p>데이미언 셔젤 감독</p>
+                                <p style="font-size:12px; color:#999; margin-bottom:5px;">다시 보고 싶은 인생 로맨스</p>
+                                <span class="price">39,800원</span>
+                                <div class="point">ⓟ 390원 적립</div>
+                            </div>
+                        </li>
+                        <li onclick="location.href='./detail_untouchable.html'" style="cursor:pointer;">
+                            <img src="https://i.namu.wiki/i/UEkRnPoqKYutjCLhTt2mGOPz8wc975aWIg3gYIC8yC9azRACiyyD54npYa8uEqk2EjmmOas4bQ9sqokyhLwA3Q.webp" alt="언터처블">
+                            <div class="horizontal-info">
+                                <span style="font-size:12px; color:var(--primary-color);">[무비 패밀리]</span>
+                                <h4>언터처블: 1%의 우정 풀슬립 한정판</h4>
+                                <div class="movie-tags">
+                                    <span class="tag">#코미디</span>
+                                    <span class="tag">#드라마</span>
+                                    <span class="tag">#명작</span>
+                                    <button class="tag-more-btn" onclick="event.stopPropagation(); this.innerHTML='#실화바탕 #우정 #프랑스영화'; this.onclick=null;">+ 더보기</button>
+                                </div>
+                                <p>올리비에르 나카체 감독</p>
+                                <p style="font-size:12px; color:#999; margin-bottom:5px;">상위 1% 귀족과 하위 1% 무일푼의 감동 실화</p>
+                                <span class="price">32,000원</span>
+                                <div class="point">ⓟ 320원 적립</div>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+        </section>
+    </main>
+</body>
+</html>

@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NO24 MOVIE - 영화 CD 전문몰</title>
+    <link rel="stylesheet" href="./style.css">
+    <!-- 무료 폰트(Noto Sans) 연동 -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- 양측 광고 영역 (스카이스크래퍼 배너) -->
+    <div class="wing-banner left-wing">
+        <div class="ad-content">
+            <span class="ad-label">광고 영역</span>
+            <p>월간 CD 정기구독<br><strong>50% 특가</strong></p>
+        </div>
+    </div>
+    <div class="wing-banner right-wing">
+        <div class="ad-content">
+            <span class="ad-label">광고 영역</span>
+            <p>신규 가입 시<br><strong>10,000 P</strong></p>
+        </div>
+    </div>
+    <!-- 최상단 헤더 -->
+    <header class="top-header">
+        <div class="logo"><a href="./index.html">NO24 MOVIE</a></div>
+        <div class="search-bar">
+            <input type="text" placeholder="찾으시는 영화 CD 제목, 감독을 검색해보세요!">
+            <button>검색</button>
+        </div>
+        <div class="user-menu">
+            <a href="./login.html">로그인</a>
+            <a href="#">회원가입</a>
+            <a href="./mypage.html">마이페이지</a>
+        </div>
+    </header>
+
+    <!-- 빠른 메뉴 (GNB) -->
+    <nav class="gnb">
+        <ul>
+            <li class="active">빠른예매</li>
+            <li>박스오피스</li>
+            <li>개봉예정작</li>
+            <li>시사회/이벤트</li>
+            <li>VOD 특별관</li>
+        </ul>
+    </nav>
+
+    <!-- 메인 콘텐츠 영역 (Grid 레이아웃) -->
+    <main class="main-container">
+        <!-- 1. 좌측 사이드바 -->
+        <aside class="sidebar">
+            <div class="sidebar-title">CD CATEGORY</div>
+            <ul class="sidebar-menu">
+                <li><a href="./closed.html" style="text-decoration: line-through; color: #999;">한국영화 CD (폐쇄)</a></li>
+                <li><a href="./foreign.html">해외영화 CD</a></li>
+                <li><a href="#">명작/고전 CD (리마스터링)</a></li>
+                <li><a href="./4k_bluray.html">4K UHD / 블루레이</a></li>
+                <li><a href="#">영화 OST CD</a></li>
+                <li><a href="#">감독 특별전 패키지</a></li>
+                <li><a href="#">중고 영화 CD 특가샵</a></li>
+                <li><a href="#">영화 포스터/굿즈</a></li>
+            </ul>
+        </aside>
+
+        <!-- 2. 중앙 메인 배너 영역 -->
+        <section class="main-banner">
+            <div class="banner-content">
+                <h2>압도적 화질의 감동<br>4K UHD 한정판 컬렉션</h2>
+                <p>지금 구매 시 소장용 스틸북과 특전 포스터를 증정합니다.</p>
+                <button class="banner-btn">CD 구매하기</button>
+            </div>
+            <!-- 하단 페이지네이션 마크 -->
+            <div class="banner-dots">
+                <span class="dot active"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+            </div>
+        </section>
+
+        <!-- 3. 우측 보조 배너 영역 -->
+        <aside class="right-banner">
+            <div class="ad-box">
+                <p>CD 플레이어가 없다면?</p>
+                <strong>레트로 포터블 ODD 특별 할인!</strong>
+            </div>
+        </aside>
+    </main>
+
+    <!-- 4. 해외영화 CD 추천 섹션 (그리드 레이아웃) -->
+    <section class="movie-grid-section">
+        <div class="section-header">
+            <h3>지금, 이 해외영화 CD ></h3>
+            <span class="page-indicator">1/3</span>
+        </div>
+        <div class="movie-grid">
+            <div class="movie-card">
+                <a href="./detail.html" style="text-decoration:none; color:inherit; display:block;">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReX5Q8FyI51tVrnW6AKluG6BtsjziFAkU5pQ&s" alt="인셉션" class="movie-poster">
+                </a>
+                <p class="movie-desc">꿈속의 꿈, 당신의 뇌를 깨울 마스터피스</p>
+                <a href="./detail.html" style="text-decoration:none; color:inherit; display:block;">
+                    <h4 class="movie-title">인셉션 (Inception)<br>10주년 4K UHD 스틸북</h4>
+                </a>
+                <div class="movie-tags">
+                    <span class="tag">#SF</span>
+                    <span class="tag">#액션</span>
+                    <span class="tag">#스릴러</span>
+                    <span class="tag hidden-tag" style="display:none;">#크리스토퍼놀란</span>
+                    <span class="tag hidden-tag" style="display:none;">#명작</span>
+                    <span class="tag hidden-tag" style="display:none;">#상상력</span>
+                    <button class="tag-more-btn" onclick="this.parentElement.querySelectorAll('.hidden-tag').forEach(t => t.style.display='inline-block'); this.style.display='none';">+ 더보기</button>
+                </div>
+                <p class="movie-author">크리스토퍼 놀란 감독 | 워너브라더스</p>
+                <strong class="movie-price">35,000원</strong>
+            </div>
+            <div class="movie-card">
+                <a href="./detail_lalaland.html" style="text-decoration:none; color:inherit; display:block;">
+                    <img src="https://mblogthumb-phinf.pstatic.net/MjAxNzAxMTdfMjcx/MDAxNDg0NjMyMzY1NTE5.Se3DarDUe06FmIIRxnzq4ZUMXBohi_vo9bggKYtvUB4g.1e3VagLIM5K7xDje0NTorE98HfrHGl_YcL7QVuPLN-Mg.PNG.slivermoon85/LALA_LAND-1.png?type=w800" alt="라라랜드" class="movie-poster">
+                </a>
+                <p class="movie-desc">황홀한 음악과 함께하는 LA의 로맨스</p>
+                <a href="./detail_lalaland.html" style="text-decoration:none; color:inherit; display:block;">
+                    <h4 class="movie-title">라라랜드 (La La Land)<br>한정판 OST 포함 패키지</h4>
+                </a>
+                <div class="movie-tags">
+                    <span class="tag">#로맨스</span>
+                    <span class="tag">#뮤지컬</span>
+                    <span class="tag">#음악</span>
+                    <span class="tag hidden-tag" style="display:none;">#LA</span>
+                    <span class="tag hidden-tag" style="display:none;">#꿈</span>
+                    <span class="tag hidden-tag" style="display:none;">#명곡</span>
+                    <button class="tag-more-btn" onclick="this.parentElement.querySelectorAll('.hidden-tag').forEach(t => t.style.display='inline-block'); this.style.display='none';">+ 더보기</button>
+                </div>
+                <p class="movie-author">데이미언 셔젤 감독 | 라이언 고슬링</p>
+                <strong class="movie-price">29,800원</strong>
+            </div>
+            <div class="movie-card">
+                <a href="./detail_dune.html" style="text-decoration:none; color:inherit; display:block;">
+                    <img src="https://i.namu.wiki/i/1ZOJDCSjLBR4E0u7zMvv1puGcSQ_GhvjLnvO4lYOnnVWch8LBNMQKvjislmbYghU4kjS_2E0Kz-_3e7NmiovVw.webp" alt="듄" class="movie-poster">
+                </a>
+                <p class="movie-desc">경이로운 스파이스의 행성 아라키스</p>
+                <a href="./detail_dune.html" style="text-decoration:none; color:inherit; display:block;">
+                    <h4 class="movie-title">듄 (Dune: Part One)<br>블루레이 초회한정판 아웃케이스</h4>
+                </a>
+                <div class="movie-tags">
+                    <span class="tag">#SF</span>
+                    <span class="tag">#우주오페라</span>
+                    <span class="tag">#모험</span>
+                    <span class="tag hidden-tag" style="display:none;">#드니빌뇌브</span>
+                    <span class="tag hidden-tag" style="display:none;">#압도적영상미</span>
+                    <span class="tag hidden-tag" style="display:none;">#아라키스</span>
+                    <button class="tag-more-btn" onclick="this.parentElement.querySelectorAll('.hidden-tag').forEach(t => t.style.display='inline-block'); this.style.display='none';">+ 더보기</button>
+                </div>
+                <p class="movie-author">드니 빌뇌브 감독 | 티모시 샬라메</p>
+                <strong class="movie-price">31,500원</strong>
+            </div>
+            <div class="movie-card">
+                <a href="./detail_titanic.html" style="text-decoration:none; color:inherit; display:block;">
+                    <img src="https://i.namu.wiki/i/J-AwFq-6xzVxDQpE3q3CwCL_QBzYfL6MPINXL1kWPeNlZXWNjayXfzXqqyi8luo4m4GM9Bsh_nhy9Ig3m5a8FQ.webp" alt="타이타닉" class="movie-poster">
+                </a>
+                <p class="movie-desc">세기의 명작, 다시 봐도 가슴 뛰는 감동</p>
+                <a href="./detail_titanic.html" style="text-decoration:none; color:inherit; display:block;">
+                    <h4 class="movie-title">타이타닉 (Titanic)<br>25주년 리마스터링 합본 CD</h4>
+                </a>
+                <div class="movie-tags">
+                    <span class="tag">#로맨스</span>
+                    <span class="tag">#재난</span>
+                    <span class="tag">#실화바탕</span>
+                    <span class="tag hidden-tag" style="display:none;">#명작</span>
+                    <span class="tag hidden-tag" style="display:none;">#제임스카메론</span>
+                    <span class="tag hidden-tag" style="display:none;">#세기의사랑</span>
+                    <button class="tag-more-btn" onclick="this.parentElement.querySelectorAll('.hidden-tag').forEach(t => t.style.display='inline-block'); this.style.display='none';">+ 더보기</button>
+                </div>
+                <p class="movie-author">제임스 카메론 감독 | 20세기폭스</p>
+                <strong class="movie-price">25,000원</strong>
+            </div>
+        </div>
+    </section>
+</body>
+</html>

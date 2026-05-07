@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>NO24 MOVIE - 듄</title>
+    <link rel="stylesheet" href="./style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+</head>
+<body style="background-color: #fff;">
+    <header class="top-header" style="border-bottom: 1px solid var(--border-color);">
+        <div class="logo"><a href="./index.html">NO24 MOVIE</a></div>
+        <div class="search-bar">
+            <input type="text" placeholder="찾으시는 영화 CD 제목, 감독을 검색해보세요!">
+            <button>검색</button>
+        </div>
+        <div class="user-menu">
+            <a href="./login.html">로그인</a>
+            <a href="#">회원가입</a>
+            <a href="./mypage.html">마이페이지</a>
+        </div>
+    </header>
+
+    <nav class="gnb">
+        <ul style="border-bottom: 1px solid var(--border-color);">
+            <li class="active">빠른예매</li>
+            <li>박스오피스</li>
+            <li>개봉예정작</li>
+            <li>시사회/이벤트</li>
+            <li>VOD 특별관</li>
+        </ul>
+    </nav>
+
+    <main class="detail-container">
+        <div class="detail-layout">
+            <div class="cover-section">
+                <img src="https://i.namu.wiki/i/1ZOJDCSjLBR4E0u7zMvv1puGcSQ_GhvjLnvO4lYOnnVWch8LBNMQKvjislmbYghU4kjS_2E0Kz-_3e7NmiovVw.webp" alt="듄 포스터" class="detail-cover">
+                <div class="cover-btns">
+                    <button>사이즈비교</button>
+                    <button>공유하기</button>
+                </div>
+            </div>
+
+            <div class="info-section">
+                <div class="info-header">
+                    <span class="badge">4K 블루레이</span>
+                    <h2>듄 (Dune: Part One) 블루레이 초회한정판 아웃케이스</h2>
+                    <p class="authors">드니 빌뇌브 (감독) | 티모시 샬라메 (주연) | 2021년 개봉</p>
+                    <p class="rating">⭐⭐⭐⭐⭐ 9.5 | 한스 짐머의 OST | 판매지수 14,020</p>
+                    
+                    <div class="movie-tags" style="margin-top: 15px;">
+                        <span class="tag">#SF</span>
+                        <span class="tag">#우주오페라</span>
+                        <span class="tag">#모험</span>
+                        <span class="tag">#명작</span>
+                        <span class="tag">#아라키스</span>
+                        <span class="tag hidden-tag" style="display:none;">#압도적영상미</span>
+                        <button class="tag-more-btn" onclick="this.parentElement.querySelectorAll('.hidden-tag').forEach(t => t.style.display='inline-block'); this.style.display='none';">+ 더보기</button>
+                    </div>
+                </div>
+
+                <div class="price-info">
+                    <div class="price-row"><span class="label">정가</span><span class="val strike">35,000원</span></div>
+                    <div class="price-row"><span class="label">판매가</span><span class="val sell-price">31,500원 <span class="discount" style="color:#d22828;">(10% 할인)</span></span></div>
+                    <div class="price-row"><span class="label">NO포인트</span><span class="val point">315원 (1% 적립) + 멤버십 추가적립</span></div>
+                </div>
+                
+                <div class="extra-info">
+                    <div class="info-row"><span class="label">추가혜택쿠폰</span><span class="val"><span style="background:#E50914; color:#fff; padding:2px 5px; font-size:11px; border-radius:2px;">쿠폰받기</span> 주문금액대별 할인쿠폰</span></div>
+                    <div class="info-row"><span class="label">결제혜택</span><span class="val">카카오페이 3,000원 즉시할인<br>네이버페이 2,000원 추첨 적립</span></div>
+                    <div class="info-row" style="margin-top:20px; border-top:1px dashed #eee; padding-top:20px;">
+                        <span class="label">배송안내</span>
+                        <span class="val">
+                            <strong style="color:#E50914;">당일배송</strong> 14시까지 주문하면 <strong>오늘</strong> 도착예정<br>
+                            <span style="font-size:12px; color:#888;">배송비: 무료</span>
+                        </span>
+                    </div>
+                </div>
+
+                <div class="movie-plot">
+                    <h3>작품소개 및 줄거리</h3>
+                    <p><strong style="font-size:18px; color:var(--primary-color);">"스파이스를 지배하는 자가 우주를 지배한다"</strong></p>
+                    <p>우주에서 가장 비싼 물질인 스파이스의 유일한 생산지 아라키스(모래행성).</p>
+                    <p>아트레이데스 가문의 후계자 폴은 예지력을 지닌 채 성장하며 위대한 운명을 맞이하게 되지만, 황제의 질투와 거대한 음모 속에서 가문은 멸망의 위기에 처하게 되는데.</p>
+                    <p>경이로운 우주와 압도적 영상 화질을 4K로 만나보자.</p>
+                </div>
+            </div>
+
+            <div class="buy-section">
+                <div class="sticky-box">
+                    <div class="qty-box">
+                        수량 <input type="number" value="1" min="1">
+                    </div>
+                    <div class="total-price">
+                        총 상품금액 별도 <strong>31,500원</strong>
+                    </div>
+                    <button class="btn-blue" onclick="alert('카트에 담겼습니다.')">카트에 넣기</button>
+                    <button class="btn-teal" onclick="alert('구매 페이지로 이동합니다.')">바로구매</button>
+                    <button class="btn-white">리스트에 넣기</button>
+                    
+                    <div style="margin-top:20px; font-size:12px; color:#777; line-height:1.5;">
+                        · 국내배송만 가능<br>
+                        · 문화비소득공제 가능 (CD류)
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

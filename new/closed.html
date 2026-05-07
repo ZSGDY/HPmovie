@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NO24 MOVIE - 폐쇠안내</title>
+    <!-- 구글 폰트 -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background-color: #111; /* 어두운 배경 */
+            color: #E50914; /* 강렬한 레드 색상 */
+            font-family: 'Noto Sans KR', sans-serif;
+        }
+
+        h1 {
+            font-size: 15vw;
+            margin: 0;
+            line-height: 1;
+            text-shadow: 0 0 20px rgba(229, 9, 20, 0.5);
+            animation: pulse 2s infinite;
+        }
+
+        p {
+            font-size: 24px;
+            color: #fff;
+            margin-top: 20px;
+        }
+
+        .back-btn {
+            margin-top: 50px;
+            padding: 15px 40px;
+            font-size: 18px;
+            font-weight: bold;
+            color: #fff;
+            background-color: #E50914;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            text-decoration: none;
+            transition: background-color 0.3s;
+        }
+
+        .back-btn:hover {
+            background-color: #B81D24;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+    </style>
+</head>
+<body>
+    <h1>폐쇠</h1>
+    <p>한국영화 CD 판매 서비스는 전면 폐쇠되었습니다.</p>
+    <a href="./index.html" class="back-btn">메인으로 돌아가기</a>
+</body>
+</html>

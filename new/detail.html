@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>NO24 MOVIE - 인셉션 (Inception) 10주년 4K UHD 스틸북</title>
+    <link rel="stylesheet" href="./style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+</head>
+<body style="background-color: #fff;">
+    <!-- 최상단 헤더 -->
+    <header class="top-header" style="border-bottom: 1px solid var(--border-color);">
+        <div class="logo"><a href="./index.html">NO24 MOVIE</a></div>
+        <div class="search-bar">
+            <input type="text" placeholder="찾으시는 영화 CD 제목, 감독을 검색해보세요!">
+            <button>검색</button>
+        </div>
+        <div class="user-menu">
+            <a href="./login.html">로그인</a>
+            <a href="#">회원가입</a>
+            <a href="./mypage.html">마이페이지</a>
+        </div>
+    </header>
+
+    <nav class="gnb">
+        <ul style="border-bottom: 1px solid var(--border-color);">
+            <li class="active">빠른예매</li>
+            <li>박스오피스</li>
+            <li>개봉예정작</li>
+            <li>시사회/이벤트</li>
+            <li>VOD 특별관</li>
+        </ul>
+    </nav>
+
+    <!-- 영화 상세 정보 메인 영역 -->
+    <main class="detail-container">
+        <div class="detail-layout">
+            <!-- 1. 좌측: 포스터 이미지 영역 -->
+            <div class="cover-section">
+                <!-- 사용자가 선택한 인셉션 포스터 이미지 표출 -->
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReX5Q8FyI51tVrnW6AKluG6BtsjziFAkU5pQ&s" alt="인셉션 포스터" class="detail-cover">
+                <div class="cover-btns">
+                    <button>사이즈비교</button>
+                    <button>공유하기</button>
+                </div>
+            </div>
+
+            <!-- 2. 중앙: 상세 정보 영역 (인터넷 실제 줄거리 포함) -->
+            <div class="info-section">
+                <div class="info-header">
+                    <span class="badge">CD/블루레이</span>
+                    <h2>인셉션 (Inception) 10주년 4K UHD 스틸북 에디션 [한정판]</h2>
+                    <p class="authors">크리스토퍼 놀란 (감독) | 레오나르도 디카프리오, 마리옹 꼬띠아르 (주연) | 워너브라더스 | 2010년 07월 개봉</p>
+                    <p class="rating">첫번째 리뷰어가 되어주세요. | 판매지수 1,234</p>
+                    
+                    <!-- 요청하신 태그 5개 기본 노출 + 숨김 처리 더보기 -->
+                    <div class="movie-tags" style="margin-top: 15px;">
+                        <span class="tag">#SF</span>
+                        <span class="tag">#액션</span>
+                        <span class="tag">#스릴러</span>
+                        <span class="tag">#명작</span>
+                        <span class="tag">#크리스토퍼놀란</span>
+                        <span class="tag hidden-tag" style="display:none;">#꿈</span>
+                        <span class="tag hidden-tag" style="display:none;">#상상력</span>
+                        <span class="tag hidden-tag" style="display:none;">#블록버스터</span>
+                        <button class="tag-more-btn" onclick="this.parentElement.querySelectorAll('.hidden-tag').forEach(t => t.style.display='inline-block'); this.style.display='none';">+ 더보기</button>
+                    </div>
+                </div>
+
+                <div class="price-info">
+                    <div class="price-row"><span class="label">정가</span><span class="val strike">45,000원</span></div>
+                    <div class="price-row"><span class="label">판매가</span><span class="val sell-price">35,000원 <span class="discount" style="color:#d22828;">(22% 할인)</span></span></div>
+                    <div class="price-row"><span class="label">NO포인트</span><span class="val point">350원 (1% 적립) + 멤버십 추가적립</span></div>
+                </div>
+                
+                <div class="extra-info">
+                    <div class="info-row"><span class="label">추가혜택쿠폰</span><span class="val"><span style="background:#E50914; color:#fff; padding:2px 5px; font-size:11px; border-radius:2px;">쿠폰받기</span> 주문금액대별 할인쿠폰</span></div>
+                    <div class="info-row"><span class="label">결제혜택</span><span class="val">카카오페이 3,000원 즉시할인<br>네이버페이 2,000원 추첨 적립</span></div>
+                    <div class="info-row" style="margin-top:20px; border-top:1px dashed #eee; padding-top:20px;">
+                        <span class="label">배송안내</span>
+                        <span class="val">
+                            <strong style="color:#E50914;">당일배송</strong> 14시까지 주문하면 <strong>오늘</strong> 도착예정<br>
+                            <span style="font-size:12px; color:#888;">배송비: 무료</span>
+                        </span>
+                    </div>
+                </div>
+
+                <div class="movie-plot">
+                    <h3>작품소개 및 줄거리</h3>
+                    <p><strong style="font-size:18px; color:var(--primary-color);">"다음을 상상해 보라. 영화 안의 영화, 그 안의 영화를."</strong></p>
+                    <p>타인의 꿈속에 침투하여 정보를 빼내거나(추출, Extraction), 반대로 무의식 속에 새로운 생각을 심는(인셉션, Inception) 기술이 존재하는 세계.</p>
+                    <p>주인공 도미닉 코브(레오나르도 디카프리오)는 최고의 실력을 갖춘 '추출가'입니다. 그는 꿈을 이용해 기업의 기밀을 훔치는 일을 하지만, 과거 아내의 죽음과 관련된 혐의로 수배자가 되어 아이들이 있는 집으로 돌아가지 못하고 있습니다.</p>
+                    <p>그러던 중 한 거대 기업의 총수인 사이토가 코브에게 불가능에 가까운 제안을 치안합니다. 사이토는 자신의 경쟁사 회장의 아들, 로버트 피셔의 무의식 속에 "기업을 분할하라"는 생각을 심는 작전인 **'인셉션'**을 성공시킨다면 그의 범죄 기록을 영원히 지워주겠다고 약속합니다.</p>
+                    <p>코브는 이 제안을 받아들이고 최고의 전문가들로 구성된 팀을 꾸려 '꿈 속의 꿈(다중 꿈)' 이라는 정교한 3단계 설계를 작전하기 위해 투입되지만, 무의식 밑바닥인 림보의 파멸적 위험이 그들을 기다리게 되는데...</p>
+                </div>
+            </div>
+
+            <!-- 3. 우측: 따라다니는 컨트롤 박스 (스티키 메뉴) -->
+            <div class="buy-section">
+                <div class="sticky-box">
+                    <div class="qty-box">
+                        수량 <input type="number" value="1" min="1">
+                    </div>
+                    <div class="total-price">
+                        총 상품금액 별도 <strong>35,000원</strong>
+                    </div>
+                    <button class="btn-blue" onclick="alert('카트에 담겼습니다.')">카트에 넣기</button>
+                    <button class="btn-teal" onclick="alert('구매 페이지로 이동합니다.')">바로구매</button>
+                    <button class="btn-white">리스트에 넣기</button>
+                    
+                    <div style="margin-top:20px; font-size:12px; color:#777; line-height:1.5;">
+                        · 국내배송만 가능<br>
+                        · 문화비소득공제 가능 (CD류)
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+</html>
